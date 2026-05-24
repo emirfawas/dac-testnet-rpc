@@ -1,0 +1,13 @@
+{
+  "name": "DAC Testnet",
+  "chainId": 21894,
+  "shortName": "dacc",
+  "rpc": [
+    "https://rpctest.dachain.tech"
+  ],
+  "nativeCurrency": {
+    "name": "DAC Coin",
+    "symbol": "DACC",
+    "decimals": 18
+  }
+}
